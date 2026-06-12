@@ -1,193 +1,222 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Swift REI Insider™ | June Solstice Lead Desk</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<script src="https://unpkg.com/lucide@latest"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swift REI Insider™ | Lead Desk</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
 
-<style>
-:root {
-    --june-bg: #0f172a;
-    --june-surface: #1e293b;
-    --june-card: #334155;
-    --june-gold: #fbbf24;
-    --june-sunset: #f59e0b;
-    --june-white: #f8fafc;
-    --june-grey: #94a3b8;
-    --june-border: #475569;
-}
+    <style>
+        :root {
+            --bg-main: #0f172a;
+            --bg-surface: #1e293b;
+            --bg-card: #334155;
+            --brand-gold: #fbbf24;
+            --brand-sunset: #f59e0b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border-color: #475569;
+            --accent-green: #10b981;
+        }
 
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-}
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
 
-body {
-    background-color: var(--june-bg);
-    color: var(--june-white);
-    padding: 30px 15px;
-    display: flex;
-    justify-content: center;
-    min-height: 100vh;
-    background-image: radial-gradient(circle at top right, rgba(251, 191, 36, 0.08), transparent 400px);
-}
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            background-image: radial-gradient(circle at top right, rgba(251, 191, 36, 0.06), transparent 500px);
+        }
 
-.container {
-    background: var(--june-surface);
-    width: 100%;
-    max-width: 680px;
-    padding: 35px;
-    border-radius: 16px;
-    border: 1px solid var(--june-border);
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
-}
+        .container {
+            background: var(--bg-surface);
+            width: 100%;
+            max-width: 720px;
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
 
-.header-area {
-    text-align: center;
-    margin-bottom: 30px;
-    padding-bottom: 20px;
-    border-bottom: 1px solid var(--june-border);
-}
+        .header-area {
+            text-align: center;
+            margin-bottom: 35px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid var(--border-color);
+        }
 
-.brand-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: var(--june-gold);
-    margin-bottom: 8px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
+        .brand-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--brand-gold);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
 
-h1 {
-    font-size: 2rem;
-    font-weight: 700;
-    letter-spacing: -0.5px;
-    color: var(--june-white);
-}
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: var(--text-main);
+        }
 
-.section-card {
-    background: rgba(255, 255, 255, 0.02);
-    padding: 20px;
-    border-radius: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    margin-bottom: 25px;
-}
+        .section-card {
+            background: rgba(255, 255, 255, 0.01);
+            padding: 24px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            margin-bottom: 25px;
+        }
 
-.section-header {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 1.1rem;
-    font-weight: 600;
-    color: var(--june-gold);
-    margin-bottom: 18px;
-}
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: var(--brand-gold);
+            margin-bottom: 20px;
+        }
 
-.grid-2 {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-}
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
 
-.form-group {
-    margin-bottom: 16px;
-}
+        @media (max-width: 600px) {
+            .grid-2 { grid-template-columns: 1fr; gap: 0; }
+        }
 
-label {
-    display: block;
-    font-size: 0.8rem;
-    font-weight: 600;
-    color: var(--june-grey);
-    margin-bottom: 6px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
+        .form-group {
+            margin-bottom: 20px;
+        }
 
-input, textarea, select {
-    width: 100%;
-    background: var(--june-card);
-    border: 1px solid var(--june-border);
-    padding: 12px 14px;
-    border-radius: 8px;
-    color: var(--june-white);
-    font-size: 0.95rem;
-    transition: all 0.2s ease;
-}
+        label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.75px;
+        }
 
-input:focus, textarea:focus, select:focus {
-    outline: none;
-    border-color: var(--june-gold);
-    box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.2);
-}
+        input, textarea, select {
+            width: 100%;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            padding: 12px 16px;
+            border-radius: 8px;
+            color: var(--text-main);
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
 
-textarea {
-    height: 80px;
-    resize: none;
-}
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: var(--brand-gold);
+            box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.15);
+        }
 
-.action-btn {
-    width: 100%;
-    background: linear-gradient(135deg, var(--june-sunset) 0%, var(--june-gold) 100%);
-    color: var(--june-bg);
-    border: none;
-    padding: 14px;
-    border-radius: 8px;
-    font-size: 1rem;
-    font-weight: 700;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-    box-shadow: 0 4px 14px 0 rgba(245, 158, 11, 0.3);
-}
+        textarea {
+            height: 90px;
+            resize: none;
+        }
 
-.action-btn:hover {
-    transform: translateY(-1px);
-    box-shadow: 0 6px 20px 0 rgba(245, 158, 11, 0.4);
-}
+        .underwriting-banner {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            padding: 16px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
 
-.toast-notice {
-    position: fixed;
-    bottom: -100px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: var(--june-card);
-    color: var(--june-white);
-    padding: 14px 28px;
-    border-radius: 50px;
-    font-weight: 600;
-    font-size: 0.95rem;
-    border: 1px solid var(--june-border);
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    transition: bottom 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    z-index: 999;
-    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
-}
-.toast-notice.show { bottom: 30px; }
-</style>
+        .underwriting-banner span {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--accent-green);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .underwriting-banner strong {
+            font-size: 1.4rem;
+            color: var(--text-main);
+        }
+
+        .action-btn {
+            width: 100%;
+            background: linear-gradient(135deg, var(--brand-sunset) 0%, var(--brand-gold) 100%);
+            color: var(--bg-main);
+            border: none;
+            padding: 16px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 14px 0 rgba(245, 158, 11, 0.25);
+        }
+
+        .action-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px 0 rgba(245, 158, 11, 0.35);
+        }
+
+        .toast-notice {
+            position: fixed;
+            bottom: -100px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--bg-card);
+            color: var(--text-main);
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            border: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: bottom 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            z-index: 999;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+        }
+        .toast-notice.show { bottom: 30px; }
+    </style>
 </head>
 <body>
 
 <div class="container">
     <div class="header-area">
-        <div class="brand-badge"><i data-lucide="sun" style="width:16px;height:16px;"></i> Swift Equity Solutions</div>
+        <div class="brand-badge"><i data-lucide="building-2" style="width:16px;height:16px;"></i> Swift Equity Solutions</div>
         <h1>REI Insider Lead Form</h1>
     </div>
 
     <!-- PROPERTY PARAMETERS -->
     <div class="section-card">
-        <div class="section-header"><i data-lucide="map-pin"></i> Property Parameters</div>
+        <div class="section-header"><i data-lucide="map-pin" style="width:20px;height:20px;"></i> Property Parameters</div>
         <div class="form-group">
             <label>Property Street Address</label>
             <input type="text" id="propertyAddress" placeholder="e.g. 1428 Elm St, Detroit MI">
@@ -201,108 +230,116 @@ textarea {
                 <label>Property Type</label>
                 <select id="propType">
                     <option value="Single Family">Single Family Home</option>
-                    <option value="Multi-Family">Multi-Family Space</option>
+                    <option value="Multi-Family">Multi-Family</option>
                 </select>
             </div>
         </div>
         <div class="form-group">
             <label>Legal Description Details</label>
-            <textarea id="legalDescription" placeholder="Lot, Block, Subdivision data rows..."></textarea>
+            <textarea id="legalDescription" placeholder="Lot, Block, Subdivision records..."></textarea>
         </div>
     </div>
 
     <!-- SELLER DOSSIER -->
     <div class="section-card">
-        <div class="section-header"><i data-lucide="user-check"></i> Seller Dossier</div>
+        <div class="section-header"><i data-lucide="users" style="width:20px;height:20px;"></i> Seller Dossier</div>
         <div class="grid-2">
             <div class="form-group">
-                <label>Seller Full Identity</label>
+                <label>Seller Name</label>
                 <input type="text" id="sellerName" placeholder="Asset Title Owner">
             </div>
             <div class="form-group">
-                <label>Seller Digital Email Connection</label>
+                <label>Seller Email</label>
                 <input type="email" id="sellerEmail" placeholder="name@domain.com">
             </div>
         </div>
         <div class="form-group">
-            <label>Mailing Address Forwarding Link</label>
-            <textarea id="mailingAddress" placeholder="Enter owner forwarding address parameters..."></textarea>
+            <label>Mailing Address</label>
+            <textarea id="mailingAddress" placeholder="Owner forwarding/mailing address details..."></textarea>
         </div>
     </div>
 
-    <!-- TRANSACTION TERMS -->
+    <!-- TRANSACTION TERMS & UNDERWRITING -->
     <div class="section-card">
-        <div class="section-header"><i data-lucide="banknote"></i> Deal Terms</div>
+        <div class="section-header"><i data-lucide="calculator" style="width:20px;height:20px;"></i> Underwriting & Terms</div>
+        
         <div class="grid-2">
             <div class="form-group">
                 <label>Projected Property ARV ($)</label>
-                <input type="number" id="leadArv" value="250000">
+                <input type="number" id="leadArv" value="250000" oninput="calculateTargetMao()">
             </div>
             <div class="form-group">
-                <label>Estimated Total Repairs ($)</label>
-                <input type="number" id="leadRepairs" value="35000">
+                <label>Estimated Repairs ($)</label>
+                <input type="number" id="leadRepairs" value="35000" oninput="calculateTargetMao()">
             </div>
         </div>
         <div class="form-group">
-            <label>Target Wholesale Fee Reward ($)</label>
-            <input type="number" id="leadWholesale" value="15000">
+            <label>Target Wholesale Fee ($)</label>
+            <input type="number" id="leadWholesale" value="15000" oninput="calculateTargetMao()">
         </div>
-        <hr style="border: 0; border-top: 1px solid var(--june-border); margin: 16px 0;">
+
+        <div class="underwriting-banner">
+            <span>Institutional MAO Target (60% ARV Baseline)</span>
+            <strong id="maoOutput">$100,000</strong>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 20px 0;">
+
         <div class="grid-2">
             <div class="form-group">
                 <label>Submitted Cash Offer ($)</label>
-                <input type="text" id="cashOffer" placeholder="Finalized offer amount match">
+                <input type="number" id="cashOffer" placeholder="Final agreed contract price">
             </div>
             <div class="form-group">
                 <label>Earnest Money Deposit (EMD) ($)</label>
-                <input type="text" id="emd" placeholder="Standard security deposit match">
+                <input type="number" id="emd" placeholder="Standard escrow deposit amount">
             </div>
         </div>
         <div class="grid-2">
             <div class="form-group">
-                <label>Target Transaction Closing Date</label>
+                <label>Target Closing Date</label>
                 <input type="date" id="closingDate">
             </div>
             <div class="form-group">
-                <label>Settlement Escrow Title Company</label>
+                <label>Settlement Title Company</label>
                 <select id="titleCompany" onchange="toggleCustomTitle()">
                     <option value="TBA">1. TBA</option>
                     <option value="Independence Title">2. Independence Title</option>
-                    <option value="Custom">3. (I enter the info myself)</option>
+                    <option value="Custom">3. Custom Title Company</option>
                 </select>
             </div>
         </div>
         <div id="customTitleDiv" class="form-group" style="display:none;">
-            <label>Custom Title Entity Dossier</label>
+            <label>Custom Title Company Dossier</label>
             <textarea id="customTitle" placeholder="Provide Firm Name, Escrow Team Point, Phone, and Email details..."></textarea>
         </div>
     </div>
 
-    <!-- INTERNAL CONTRACT ROOM NOTES -->
+    <!-- STRATEGIC FILE LOGS -->
     <div class="section-card">
-        <div class="section-header"><i data-lucide="file-edit"></i> Internal Contract Room Notes</div>
+        <div class="section-header"><i data-lucide="file-text" style="width:20px;height:20px;"></i> Strategy & Contract Notes</div>
         <div class="form-group">
             <label>Additional Strategic Provisions Log</label>
-            <textarea id="contractNotes" placeholder="Log unique asset scenarios, special considerations, or structural notes here..."></textarea>
+            <textarea id="contractNotes" placeholder="Log unique asset scenarios, special considerations, or transaction structures here..."></textarea>
         </div>
     </div>
 
     <button class="action-btn" onclick="downloadLead()">
-        <i data-lucide="download"></i> Download Sheet Terminal Notes (.txt)
+        <i data-lucide="file-down"></i> Export Lead Pipeline Notes (.txt)
     </button>
 </div>
 
 <div class="toast-notice" id="toast">
-    <i data-lucide="check-circle-2" style="color: var(--june-gold);"></i> Lead data exported successfully
+    <i data-lucide="check-circle" style="color: var(--brand-gold);"></i> Lead data exported successfully
 </div>
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
     lucide.createIcons();
     initializeDefaultTimelineDates();
+    calculateTargetMao();
 });
 
-// Automatically sets default target closing parameters exactly 30 days out from today
 function initializeDefaultTimelineDates() {
     const today = new Date();
     const targetDate = new Date(today.setDate(today.getDate() + 30));
@@ -313,6 +350,19 @@ function initializeDefaultTimelineDates() {
     document.getElementById("closingDate").value = `${year}-${month}-${day}`;
 }
 
+function calculateTargetMao() {
+    const arv = parseFloat(document.getElementById("leadArv").value) || 0;
+    const repairs = parseFloat(document.getElementById("leadRepairs").value) || 0;
+    const fee = parseFloat(document.getElementById("leadWholesale").value) || 0;
+    
+    const mao = (arv * 0.60) - repairs - fee;
+    
+    document.getElementById("maoOutput").innerText = mao > 0 
+        ? `$${Math.round(mao).toLocaleString()}` 
+        : `$0 (Review Numbers)`;
+    return mao;
+}
+
 function toggleCustomTitle(){
     let title = document.getElementById("titleCompany").value;
     document.getElementById("customTitleDiv").style.display = (title === "Custom") ? "block" : "none";
@@ -320,20 +370,18 @@ function toggleCustomTitle(){
 
 function downloadLead(){
     let titleCompanyValue = document.getElementById("titleCompany").value;
+    const targetMaoValue = calculateTargetMao();
 
     if(titleCompanyValue === "Independence Title"){
-        titleCompanyValue = `Independence Title
-10000 N Central Expy #120 Dallas,Tx 75231
-Escrow Officer: Nicole McGuyer
-Phone Number: 214.269.8230
-Escrow Email: Nicole.McGuyer@independencetitle.com
-Assistant:
-Email: TeamNicole@independencetitle.com`;
+        titleCompanyValue = `Independence Title\n10000 N Central Expy #120 Dallas, Tx 75231\nEscrow Officer: Nicole McGuyer\nPhone Number: 214.269.8230\nEscrow Email: Nicole.McGuyer@independencetitle.com\nAssistant Email: TeamNicole@independencetitle.com`;
     } else if(titleCompanyValue === "TBA") {
         titleCompanyValue = `TBA`;
     } else if(titleCompanyValue === "Custom"){
         titleCompanyValue = document.getElementById("customTitle").value;
     }
+
+    const cashOfferVal = document.getElementById("cashOffer").value ? `$${parseFloat(document.getElementById("cashOffer").value).toLocaleString()}` : "Pending";
+    const emdVal = document.getElementById("emd").value ? `$${parseFloat(document.getElementById("emd").value).toLocaleString()}` : "Pending";
 
     const text = `=====================================================
 SWIFT REI INSIDER™ PIPELINE LEAD EXPORT
@@ -341,49 +389,47 @@ SWIFT REI INSIDER™ PIPELINE LEAD EXPORT
 
 PROPERTY PARAMETERS
 -------------------------------------
-Address: ${document.getElementById("propertyAddress").value}
-APN Code: ${document.getElementById("apn").value}
+Address: ${document.getElementById("propertyAddress").value || 'N/A'}
+APN Code: ${document.getElementById("apn").value || 'N/A'}
 Type: ${document.getElementById("propType").value}
-Legal Details: ${document.getElementById("legalDescription").value}
+Legal Details: ${document.getElementById("legalDescription").value || 'N/A'}
 
 SELLER DOSSIER
 -------------------------------------
-Name: ${document.getElementById("sellerName").value}
-Email: ${document.getElementById("sellerEmail").value}
-Mailing Address: ${document.getElementById("mailingAddress").value}
+Name: ${document.getElementById("sellerName").value || 'N/A'}
+Email: ${document.getElementById("sellerEmail").value || 'N/A'}
+Mailing Address: ${document.getElementById("mailingAddress").value || 'N/A'}
 
 UNDERWRITING NUMBERS
 -------------------------------------
 Projected ARV: $${parseInt(document.getElementById("leadArv").value || 0).toLocaleString()}
 Est. Repairs: $${parseInt(document.getElementById("leadRepairs").value || 0).toLocaleString()}
 Wholesale Fee: $${parseInt(document.getElementById("leadWholesale").value || 0).toLocaleString()}
+Calculated MAO Target (60%): $${Math.round(targetMaoValue).toLocaleString()}
 
 FINALIZED TRANSACTION TERMS
 -------------------------------------
-Submitted Cash Offer: ${document.getElementById("cashOffer").value}
-Earnest Money Deposit (EMD): ${document.getElementById("emd").value}
-Target Closing Date Target: ${document.getElementById("closingDate").value}
-Assigned Escrow Title Firm: \n${titleCompanyValue}
+Submitted Cash Offer: ${cashOfferVal}
+Earnest Money Deposit (EMD): ${emdVal}
+Target Closing Date: ${document.getElementById("closingDate").value}
+Assigned Escrow Title Firm:\n${titleCompanyValue}
 
-STRATEGIC NOTES & ADDENDUMS
+STRATEGIC NOTES & PROVISIONS
 -------------------------------------
-${document.getElementById("contractNotes").value}
-
-=====================================================
-GENERATED SECURELY VIA SWIFT EQUITY SOLUTIONS LOGISTICS DESK
-=====================================================`;
+${document.getElementById("contractNotes").value || 'No special structural considerations logged.'}
+`;
 
     const blob = new Blob([text], {type:'text/plain'});
     const link = document.createElement('a');
 
+    const cleanAddress = document.getElementById("propertyAddress").value.replace(/[^a-z0-9]/gi, '_').toLowerCase();
     link.href = URL.createObjectURL(blob);
-    link.download = `Swift_Lead_${document.getElementById("propertyAddress").value.replace(/[^a-z0-9]/gi, '_').toLowerCase() || 'export'}.txt`;
+    link.download = `Swift_Lead_${cleanAddress || 'export'}.txt`;
 
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
 
-    // Dynamic toast notification bounce
     const toast = document.getElementById("toast");
     toast.classList.add("show");
     setTimeout(() => { toast.classList.remove("show"); }, 2500);
